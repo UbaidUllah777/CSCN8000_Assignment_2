@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Virtual environment
+.venv/
+
+# Temporary professor reference materials
+/week 11/
+/week 11.zip/
+/cscn8000 Assignment2.pdf
+
+# Original dataset
+/housing.csv
+
+# Jupyter temporary files
+.ipynb_checkpoints/
